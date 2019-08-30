@@ -21,3 +21,43 @@ If your question has not been asked before, click on the 'New Issue' button:
 
 This will take you to a screen that will ask you what kind of issue you want to create. Out of the options available, please select Question's 'Get Started'
 ![question](https://raw.githubusercontent.com/betteridiot/b575f19/master/assets/get_started.png)
+
+---
+# The Template
+A screen will pop up that looks like this:
+![template](https://raw.githubusercontent.com/betteridiot/b575f19/master/assets/template.png)
+
+This is a text-entry field that uses what is called Markdown formatting. For more information on how to use it, go to https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf
+
+If, at any time, you want to see if how your question *looks* after formatting, click the 'Preview' tab:
+![preview](https://raw.githubusercontent.com/betteridiot/b575f19/master/assets/preview.png)
+
+This will take your markdown formatted text and render it. The particularly helpful thing about markdown is that it allows us display code separate from text (something that Word and Canvas don't do well).
+
+Here are some quick tips regarding markdown format:
+* To make something **bold**, use \*\*bold\*\*
+* To make something _italic_, use \_italic\_
+* To make a word look like `code`, surround the word with \` (backtick, just above the tilde ~)
+    * Example, to make `code`, we would type \`code\`
+* To make blocks of syntax highlighted code, we use code blocks:
+    * To make:
+    ```python
+    print('Hello, World!')
+    ```
+    * We would type:    
+    \`\`\`python (or whatever syntax you are using)   
+    print('Hello, world')   
+    \`\`\`   
+
+**Lastly**, GitHub does something really nice for people that are writing issues. Anytime you
+need to insert a screenshot, all you have to do is take your screenshot and paste it into the 
+text-entry area. It *should* automatically add a line that looks like this:
+```markdown
+![image](https://user-images.githubusercontent.com/25447319/64044238-4b164780-cb34-11e9-94ec-bd2b94051daa.png)
+```
+
+---
+# Just fill out the relevant parts of the question template, and click 'Submit new issue'
+![submit](https://raw.githubusercontent.com/betteridiot/b575f19/master/assets/submit.png)
+
+
