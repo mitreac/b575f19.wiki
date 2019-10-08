@@ -9,12 +9,8 @@ This wiki is here to teach you how to update your repo.
 3. Type:
     * ```bash
       git stash                        # Temporarily stores your local changes in a branch
-      git stash branch my_changes      # Save changes as a branch
-      git commit -am 'stashed changes' # commit those changes
-      git checkout master              # move to the master branch
-      git pull                         # Updates the repo
-      git merge -X theirs my_changes   # Overwrites some of updated files with your stored local changes
-      git branch -d my_changes         # Cleanup branches
+      git pull                         # Update from online
+      git checkout stash@{0} .         # Load your stored changes
       ```
 4. Now you can start up Jupyter Lab/Notebook
 
