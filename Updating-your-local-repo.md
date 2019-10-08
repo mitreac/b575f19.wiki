@@ -14,6 +14,7 @@ This wiki is here to teach you how to update your repo.
       git checkout master              # move to the master branch
       git pull                         # Updates the repo
       git merge -X theirs my_changes   # Overwrites some of updated files with your stored local changes
+      git branch -d my_changes         # Cleanup branches
       ```
 4. Now you can start up Jupyter Lab/Notebook
 
